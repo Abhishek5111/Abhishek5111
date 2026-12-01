@@ -1,13 +1,13 @@
 <!-- ============ HEADER BANNER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abhishek%20B&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=NLP%20Researcher%20%E2%80%A2%20Data%20Analyst%20%E2%80%A2%20AI%2FML%20Engineer&descSize=20&descAlignY=60" width="100%" alt="Abhishek B banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abhishek%20B&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=NLP%20Researcher%20%E2%80%A2%20Data%20Analyst%20%E2%80%A2%20AI%2FML%20Engineer%20%E2%80%A2%20Digital%20Marketer&descSize=18&descAlignY=60" width="100%" alt="Abhishek B banner"/>
 
 ### IEEE IGNITE 2026 · Multilingual NLP & Bias Auditing
 
 <br/>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/abhishek-b-a10483447"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:abhishek.b511105@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=Abhishek5111&label=Profile%20Views&color=2c5364&style=for-the-badge" alt="Profile views"/>
 <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2c5364?style=for-the-badge" alt="Open to work"/>
@@ -44,7 +44,7 @@
 
 <br/><br/>
 
-📍 **Bengaluru, India** &nbsp;|&nbsp; 🟢 **Open to:** Data Analyst · AI/ML Engineer roles
+📍 **Bengaluru, India** &nbsp;|&nbsp; 🟢 **Open to:** Data Analyst · AI/ML Engineer · Digital Marketing roles
 
 </div>
 
@@ -226,9 +226,15 @@
 <table>
   <tr>
     <td width="100%">
-      <b>Peer-Reviewed Paper</b> <code>IEEE IGNITE 2026</code><br/>
-      <i>Cross-Lingual Gender Bias Reduction in Multilingual Language Models for Low-Resource Languages</i>
-      <p>Proposes Cross-Lingual Anchoring (CLA), a parameter-efficient method that uses English as a reference to reduce gender bias in Malayalam. Bias audits across 4 models (XLM-R Large, MuRIL, IndicBERT, mBERT) are backed by ANOVA, t-tests, Tukey HSD and bootstrap confidence intervals.</p>
+      <b>Co-Authored Paper</b> <code>IEEE IGNITE 2026</code><br/>
+      <i>A Novel Approach for Gender Bias Reduction in Multi-Lingual Language Models for Low Resource Languages</i>
+      <p><sub>Krishna Presannakumar, Deva Nandan K, Praveen V P, P Daniel Raj, <b>Abhishek B</b> · Department of Computer Science, CHRIST (Deemed to be University)</sub></p>
+      <p>Evaluates gender bias in Malayalam using masked language modelling probes on parallel English–Malayalam sentence pairs from FLORES-200, and proposes <b>Cross-Lingual Anchoring (CLA)</b>, a lightweight debiasing method that uses English as a reference.</p>
+      <ul>
+        <li>Aligns Malayalam masked-token distributions with English by minimising KL divergence, trained through LoRA adapters on a frozen XLM-RoBERTa</li>
+        <li>Masculine and feminine probabilities converge toward parity after CLA, narrowing the bias gap</li>
+        <li>Minimal side effects: MLM accuracy 0.91 → 0.90, cross-lingual cosine similarity 0.8795 → 0.8809</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -267,11 +273,11 @@
 <div align="center">
 
 <a href="mailto:abhishek.b511105@gmail.com"><img src="https://img.shields.io/badge/ABHISHEK.B511105@GMAIL.COM-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/ABHISHEK%20B-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/abhishek-b-a10483447"><img src="https://img.shields.io/badge/ABHISHEK%20B-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 <br/><br/>
 
-Bengaluru, India &nbsp;|&nbsp; Open to Data Analyst · AI/ML Engineer roles
+Bengaluru, India &nbsp;|&nbsp; Open to Data Analyst · AI/ML Engineer · Digital Marketing roles
 
 <br/>
 
